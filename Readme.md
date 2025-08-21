@@ -1877,4 +1877,4 @@ Helper/Utility classes are like the essential, specialized tools in your develop
 With this chapter, we have now covered the main architectural components and common utility patterns used in the Invenquity backend application!
 
 ---
-
+[Invenquity Frontend](https://github.com/chaoticipher/Invenquity-frontend)
