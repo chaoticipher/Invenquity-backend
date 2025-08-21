@@ -1878,8 +1878,3 @@ With this chapter, we have now covered the main architectural components and com
 
 ---
 
-For detailed information, please refer to the individual repositories:
-
-- [Invenquity Frontend](https://github.com/anandpiyush1521/Invenquity-frontend)
-- [Invenquity Backend](https://github.com/anandpiyush1521/Invenquity)
-
